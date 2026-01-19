@@ -1,4 +1,3 @@
-```markdown
 # 📝 Flutter Minimalist To-Do App
 
 A clean, modern To-Do application built with Flutter. Designed with a focus on UI/UX, featuring a dark mode aesthetic, task categorization, and smooth gesture interactions.
